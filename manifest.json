@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "SlideShare Downloader Pro",
+  "version": "1.0.0",
+  "description": "Collect slide images from the currently open SlideShare presentation and save them as PDF.",
+  "permissions": ["activeTab", "scripting", "storage", "downloads", "offscreen"],
+  "host_permissions": [
+    "https://www.slideshare.net/*",
+    "https://slideshare.net/*",
+    "https://*.slidesharecdn.com/*"
+  ],
+  "action": {
+    "default_title": "SlideShare Downloader Pro",
+    "default_popup": "popup.html"
+  },
+  "background": { "service_worker": "background.js", "type": "module" }
+}

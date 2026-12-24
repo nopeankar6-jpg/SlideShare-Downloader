@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SlideShare Downloader Pro</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="logo">PDF</div>
+      <div><h1>SlideShare Downloader</h1><p>Downloader Pro · Chrome Extension</p></div>
+    </header>
+    <section class="presentation">
+      <div class="eyebrow">TRANG HIỆN TẠI</div>
+      <div id="pageTitle" class="page-title">Đang kiểm tra trang...</div>
+      <div id="pageUrl" class="page-url"></div>
+    </section>
+    <div class="settings">
+      <div><span>Chất lượng</span><strong>2048px</strong></div>
+      <div><span>Định dạng</span><strong>PDF</strong></div>
+      <div><span>Tự thử lại</span><strong>3 lần</strong></div>
+    </div>
+    <section class="progress-card">
+      <div class="progress-top"><span id="status">Sẵn sàng</span><strong id="percent">0%</strong></div>
+      <div class="track"><div id="bar"></div></div>
+      <div class="progress-bottom"><span id="count">0 / 0 slide</span><span id="detail">Chưa bắt đầu</span></div>
+    </section>
+    <div class="actions">
+      <button id="start" class="primary">Quét và tải PDF</button>
+      <button id="resume" class="secondary">Tiếp tục tải</button>
+    </div>
+    <div id="message" class="message">Mở một trang trình chiếu SlideShare rồi nhấn “Quét và tải PDF”.</div>
+    <section class="history-section">
+      <div class="history-heading"><h2>Lịch sử tải</h2><button id="clearHistory" class="text-button">Xóa lịch sử</button></div>
+      <div id="history" class="history-list"><div class="empty">Chưa có lịch sử tải.</div></div>
+    </section>
+    <footer>Chỉ tải nội dung bạn có quyền truy cập.</footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
